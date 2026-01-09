@@ -9,6 +9,7 @@ use App\Http\Controllers\ScanController;
 
 
 
+
 /*
 |--------------------------------------------------------------------------
 | Redirect root
@@ -63,6 +64,8 @@ Route::get('items/{product}/print', [ProductController::class, 'printBarcodes'])
     Route::get('employees/{employee}/edit', [EmployeeController::class, 'edit'])->name('employees.edit');
     Route::put('employees/{employee}', [EmployeeController::class, 'update'])->name('employees.update');
     Route::delete('employees/{employee}', [EmployeeController::class, 'destroy'])->name('employees.destroy');
+    Route::get('/employees/{id}/attestation', [EmployeeController::class, 'generateAttestation'])->name('employees.attestation');
+
 
     /* ================= Logout ================= */
     Route::get('/logout', [AdminAuthController::class, 'logout'])->name('admin.logout');

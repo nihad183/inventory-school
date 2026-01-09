@@ -19,6 +19,8 @@
             <th>Spécialité</th>
             <th>CV</th>
             <th>Actions</th>
+            <th>Attestation</th>
+
         </tr>
     </thead>
     <tbody>
@@ -45,6 +47,12 @@
                     <span>-</span>
                 @endif
             </td>
+            <td>
+    <a href="{{ route('employees.attestation', $employee->id) }}" target="_blank" class="btn-attestation">
+        Voir Attestation
+    </a>
+</td>
+
             <td class="actions">
                 <a href="{{ route('employees.edit', $employee->id) }}" class="btn-edit">Modifier</a>
                 <form action="{{ route('employees.destroy', $employee->id) }}" method="POST" style="display:inline;">
@@ -121,6 +129,19 @@ h2 {
     cursor: pointer;
     text-decoration: none;
 }
+.btn-attestation {
+    padding: 5px 10px;
+    background-color: #ffc107;
+    color: #212c3f;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+}
+.btn-attestation:hover {
+    background-color: #e0a800;
+    color: #fff;
+}
+
 
 .btn-edit {
     background-color: #007bff;

@@ -73,6 +73,19 @@
                 <input type="text" name="specialty" value="{{ old('specialty') }}">
             </div>
         </div>
+        <!-- Dates de travail -->
+<div class="form-row">
+    <div class="form-group">
+        <label>Date de début de travail <span>*</span></label>
+        <input type="date" name="start_date" value="{{ old('start_date') }}" required>
+    </div>
+    <div class="form-group">
+        <label>Date de fin de travail</label>
+        <input type="date" name="end_date" value="{{ old('end_date') }}">
+        <small style="color:#666;">Laisser vide si le contrat est en cours</small>
+    </div>
+</div>
+
 
         <!-- Photo et CV -->
         <div class="form-row">
