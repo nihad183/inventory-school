@@ -3,9 +3,8 @@
 
 @section('content')
 
-<h2 style="margin-bottom:20px;">Items</h2>
+<h2 style="margin-bottom:20px;">Articles</h2>
 
-<!-- عرض المنتجات على شكل مربعات قابلة للنقر -->
 <div class="items-grid">
     @foreach($products as $p)
         <a href="#" class="item-card" data-id="{{ $p->id }}">

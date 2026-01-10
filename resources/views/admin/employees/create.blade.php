@@ -54,6 +54,15 @@
             </div>
         </div>
 
+        <!-- Adresse -->
+<div class="form-row">
+    <div class="form-group">
+        <label>Adresse</label>
+        <input type="text" name="address" value="{{ old('address') }}">
+    </div>
+</div>
+
+
         <!-- Poste et Spécialité -->
         <div class="form-row">
             <div class="form-group">

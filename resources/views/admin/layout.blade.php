@@ -18,7 +18,7 @@
             <a href="/admin/dashboard">Tableau de bord</a>
             <a href="{{route ('products.index')}}">Produits</a>
             <a href="{{ route('items.index') }}">Articles</a>
-<a href="{{ route('admin.scan.page') }}">Scan Products</a>
+<a href="{{ route('admin.scan.page') }}">Scan Produits</a>
             <a href="{{ route('employees.index') }}">Gestion du Personnel</a>
 
 

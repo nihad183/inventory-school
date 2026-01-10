@@ -18,8 +18,9 @@
             <th>Poste</th>
             <th>Spécialité</th>
             <th>CV</th>
-            <th>Actions</th>
             <th>Attestation</th>
+            <th>Actions</th>
+            
 
         </tr>
     </thead>
@@ -42,14 +43,14 @@
             <td>{{ $employee->specialty ?? '-' }}</td>
             <td>
                 @if($employee->cv)
-                    <a href="{{ asset('uploads/cv/'.$employee->cv) }}" target="_blank" class="btn-cv">Voir CV</a>
+                    <a href="{{ asset('uploads/cv/'.$employee->cv) }}" target="_blank" class="btn-cv"> CV</a>
                 @else
                     <span>-</span>
                 @endif
             </td>
             <td>
     <a href="{{ route('employees.attestation', $employee->id) }}" target="_blank" class="btn-attestation">
-        Voir Attestation
+        Voir 
     </a>
 </td>
 
@@ -130,12 +131,17 @@ h2 {
     text-decoration: none;
 }
 .btn-attestation {
-    padding: 5px 10px;
+    
     background-color: #ffc107;
-    color: #212c3f;
-    text-decoration: none;
+    color: #fff;
+     margin: 2px;
+    padding: 5px 10px;
     border-radius: 4px;
-    font-size: 12px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    
 }
 .btn-attestation:hover {
     background-color: #e0a800;

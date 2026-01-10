@@ -29,6 +29,7 @@ class EmployeeController extends Controller
             'phone'      => 'nullable|string|max:20',
             'birth_date' => 'nullable|date',
             'birth_place'=> 'nullable|string|max:255',
+            'address'    => 'nullable|string|max:255', 
             'position'   => 'required|string',
             'specialty'  => 'nullable|string|max:255',
             'photo'      => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048',

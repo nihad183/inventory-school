@@ -47,13 +47,21 @@
         <div class="form-row">
             <div class="form-group">
                 <label>Date de naissance</label>
-                <input type="date" name="birth_date" value="{{ old('birth_date', $employee->birth_date) }}">
+                <input type="date" name="birth_date" value="{{ old('birth_date', optional($employee->birth_date)->format('Y-m-d')) }}">
             </div>
             <div class="form-group">
                 <label>Lieu de naissance</label>
                 <input type="text" name="birth_place" value="{{ old('birth_place', $employee->birth_place) }}">
             </div>
         </div>
+        <!-- Adress -->
+        <div class="form-row">
+    <div class="form-group">
+        <label>Adresse</label>
+        <input type="text" name="address" value="{{ old('address', $employee->address) }}">
+    </div>
+</div>
+
 
         <!-- Poste et Spécialité -->
         <div class="form-row">
@@ -74,6 +82,24 @@
                 <input type="text" name="specialty" value="{{ old('specialty', $employee->specialty) }}">
             </div>
         </div>
+        <!-- Dates de travail -->
+<div class="form-row">
+    <div class="form-group">
+        <label>Date de début de travail <span>*</span></label>
+        <input type="date"
+               name="start_date"
+               value="{{ old('start_date', optional($employee->start_date)->format('Y-m-d')) }}"
+               required>
+    </div>
+
+    <div class="form-group">
+        <label>Date de fin de travail</label>
+        <input type="date"
+               name="end_date"
+               value="{{ old('end_date', optional($employee->end_date)->format('Y-m-d')) }}">
+    </div>
+</div>
+
 
         <!-- Photo et CV -->
         <div class="form-row">

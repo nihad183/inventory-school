@@ -2,7 +2,7 @@
 @section('title', 'Products')
 
 @section('content')
-<h2 style="margin-bottom:20px;">Products</h2>
+<h2 style="margin-bottom:20px;">Produits</h2>
 
 @if(session('success'))
     <div style="color:green; margin-bottom:15px;">{{ session('success') }}</div>
@@ -28,7 +28,7 @@
             <th>Nom</th>
             <th>Quantité</th>
             <th>Date</th>
-            <th>Action</th> <!-- عمود جديد -->
+            <th>Action</th> 
         </tr>
     </thead>
     <tbody>
